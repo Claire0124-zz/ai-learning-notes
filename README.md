@@ -1,1 +1,10 @@
-# ai-learning-notes
+# AI 学习笔记
+
+面向初学者的 AI 学习记录，用具体例子解释概念、工作原理和应用边界。
+
+## 笔记目录
+
+1. [大模型幻觉：是什么、如何产生、如何减少](notes/01-hallucinations.md)
+2. [Agent 入门：类型、概念区别与任务全流程](notes/02-agents.md)
+
+笔记会持续修订。欢迎通过 Issues 提出问题与纠错建议。
